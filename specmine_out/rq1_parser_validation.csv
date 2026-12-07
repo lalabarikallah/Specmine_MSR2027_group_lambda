@@ -1,0 +1,9 @@
+feature,exact_agreement,precision,recall
+has_acceptance_criteria,1.0,1.0,1.0
+has_edge_cases,1.0,1.0,1.0
+has_non_goals,1.0,1.0,1.0
+has_success_criteria,1.0,1.0,1.0
+n_needs_clarification,1.0,1.0,1.0
+n_todo,1.0,1.0,1.0
+has_unfilled_placeholder,0.9966,0.9902,0.9612
+n_words,1.0,1.0,1.0

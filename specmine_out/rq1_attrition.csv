@@ -1,0 +1,15 @@
+step,specs,repos
+0. specs joined with features,468307,72511
+1. content and history collected,468163,72497
+2. drop archived and config,300156,70500
+3. drop forks and templates,297584,70206
+"4. English, no lorem ipsum",268657,62788
+5. not tiny,267759,62621
+6. no duplicate content (keep earliest),243947,60251
+7. at most 10 per repo,141546,60251
+8. tools with >= 30 specs,141532,60248
+9. balanced sample,4000,2716
+10. created by 2026-06-11 (full 30 days),3377,2356
+11. day-one version downloaded,3189,2245
+12. day one not tiny (>= 30 words),3110,2224
+13. no duplicate day-one text,3105,2220
